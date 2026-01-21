@@ -1,0 +1,15 @@
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\bin\Release\KinnectSignLang.exe.config
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\bin\Release\KinnectSignLang.exe
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\bin\Release\KinnectSignLang.pdb
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\MainWindow.baml
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\ManageSigns.baml
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\MainWindow.g.cs
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\ManageSigns.g.cs
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\App.g.cs
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\KinnectSignLang_Content.g.cs
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\KinnectSignLang_MarkupCompile.cache
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\KinnectSignLang.g.resources
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\KinnectSignLang.Properties.Resources.resources
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\KinnectSignLang.csproj.GenerateResource.Cache
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\KinnectSignLang.exe
+C:\Users\Rashid\Documents\Visual Studio 2010\Projects\KinnectSignLang\KinnectSignLang\obj\x86\Release\KinnectSignLang.pdb
